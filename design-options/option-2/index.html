@@ -249,9 +249,16 @@
       .hero__creds { gap: 4px 16px; }
     }
       .club__sub { font-family: var(--serif); font-weight: 330; font-size: clamp(20px, 2vw, 26px); margin: -6px 0 18px; opacity: .85; }
-    .substack { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(28px, 5vw, 80px); align-items: end; }
-    .substack__actions { margin-top: 22px; }
-    @media (max-width: 820px) { .substack { grid-template-columns: 1fr; } }
+      .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .rotator { font-size: clamp(32px, 5.2vw, 70px); white-space: nowrap; line-height: 1.1; margin-bottom: .45em; }
+    .rotator__fixed { letter-spacing: .04em; font-weight: 400; }
+    .rotator__word { display: inline-block; font-style: italic; font-weight: 300; color: var(--sage-deep);
+      transition: opacity .45s ease, filter .45s ease, transform .45s ease; }
+    .rotator__word.is-out { opacity: 0; filter: blur(4px); transform: translateY(.12em); }
+    .club__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .club .btn.btn--ghost { background: transparent; color: var(--paper); border-color: rgba(247,242,233,.5); }
+    .club .btn.btn--ghost:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+    @media (prefers-reduced-motion: reduce) { .rotator__word { transition: none; } }
   </style>
 </head>
 <body>
@@ -285,8 +292,7 @@
         <ul>
           <li><a href="#paths">Counselling</a></li>
           <li><a href="#approach">Art Therapy</a></li>
-          <li><a href="#substack">Substack</a></li>
-          <li><a href="#club">Book Club</a></li>
+          <li><a href="#club">Rooted &amp; Becoming</a></li>
           <li><a href="#book">Children’s Book</a></li>
           <li><a href="#about">About</a></li>
         </ul>
@@ -312,7 +318,7 @@
       <div class="wrap">
         <div>
           <p class="eyebrow">Counselling · Art Therapy · Calgary</p>
-          <h1>Create space, create curiosity, <em>create connections.</em></h1>
+          <h1 class="rotator"><span class="rotator__fixed">CREATE</span> <span class="rotator__word" aria-hidden="true">counselling</span><span class="sr-only">counselling</span></h1>
           <p class="lede">Relational, creative therapy for children, families and adults in Calgary. Specializing in attachment, emotional intelligence and healthy family relationships.</p>
           <div class="hero__actions">
             <a class="btn" href="#contact">Book a consultation</a>
@@ -516,36 +522,24 @@
       <div class="wrap">
         <div>
           <svg class="club__book" viewBox="0 0 130 70" aria-hidden="true"><g class="pen" filter="url(#wobble)"><path d="M65 14 C50 7 28 6 8 11 L8 62 C28 57 50 58 65 65 C80 58 102 57 122 62 L122 11 C102 6 80 7 65 14Z"/><path d="M65 14 L65 65"/><path d="M18 22 C30 19 42 19 54 22 M18 31 C30 28 42 28 54 31 M18 40 C30 37 42 37 54 40"/><path d="M76 22 C88 19 100 19 112 22 M76 31 C88 28 100 28 112 31"/></g></svg>
-          <p class="eyebrow">Book club · forming now</p>
+          <p class="eyebrow">Book club &amp; Substack · forming now</p>
           <h2>Rooted and Becoming</h2>
-          <p class="club__sub"><em>A book club on faith and mental health.</em></p>
+          <p class="club__sub"><em>A book club and Substack on faith and mental health.</em></p>
           <p class="lede">Together with a colleague, I’m starting a book club for thoughtful readers who want to explore where belief, psychology and wellbeing meet — reading closely, asking honest questions and talking generously across perspectives.</p>
         </div>
         <aside class="club__card" aria-label="Rooted and Becoming details">
           <h3>At a glance</h3>
           <dl>
             <dt>For</dt><dd>Curious, reflective readers — clinicians, people of faith and seekers alike</dd>
+            <dt>Read</dt><dd>Reflections, reading notes and book picks on Substack</dd>
             <dt>Format</dt><dd>Details to come</dd>
             <dt>First meeting</dt><dd>Details to come</dd>
           </dl>
-          <a class="btn" href="mailto:kathrynkazmerik@gmail.com?subject=Rooted%20and%20Becoming%20book%20club">Register your interest</a>
-        </aside>
-      </div>
-    </section>
-
-    <!-- Substack -->
-    <section class="section" id="substack">
-      <div class="wrap substack">
-        <div>
-          <p class="eyebrow">Substack</p>
-          <h2>Notes on attachment, family &amp; <em>feeling.</em></h2>
-        </div>
-        <div>
-          <p class="lede">I write on Substack about raising emotionally healthy children, secure relationships, art and faith. Subscribe to get new posts straight to your inbox.</p>
-          <div class="substack__actions">
-            <a class="btn" href="../../substack/">Read &amp; subscribe on Substack</a>
+          <div class="club__actions">
+            <a class="btn" href="../../substack/">Subscribe on Substack</a>
+            <a class="btn btn--ghost" href="mailto:kathrynkazmerik@gmail.com?subject=Rooted%20and%20Becoming%20book%20club">Register your interest</a>
           </div>
-        </div>
+        </aside>
       </div>
     </section>
 
@@ -589,7 +583,6 @@
         <div>
           <h4>Read</h4>
           <ul>
-            <li><a href="#substack">Substack</a></li>
             <li><a href="#book">Children’s book</a></li>
             <li><a href="#club">Rooted and Becoming</a></li>
           </ul>
@@ -622,6 +615,25 @@
       nav.querySelectorAll('ul a').forEach(function (a) {
         a.addEventListener('click', function () { nav.classList.remove('open'); btn.setAttribute('aria-expanded', false); });
       });
+    })();
+  </script>
+  <script>
+    (function () {
+      var el = document.querySelector('.rotator__word');
+      if (!el || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var words = ['counselling', 'space', 'safety', 'connections', 'belonging', 'wholeness', 'curiosity',
+                   'conversations', 'possibilities', 'opportunities', 'solutions', 'art', 'beauty'];
+      var HOLD_TITLE = 4200, HOLD_WORD = 1300, FADE = 450, i = 0;
+      function next() {
+        el.classList.add('is-out');
+        setTimeout(function () {
+          i = (i + 1) % words.length;
+          el.textContent = words[i];
+          el.classList.remove('is-out');
+          setTimeout(next, i === 0 ? HOLD_TITLE : HOLD_WORD);
+        }, FADE);
+      }
+      setTimeout(next, HOLD_TITLE);
     })();
   </script>
 </body>
