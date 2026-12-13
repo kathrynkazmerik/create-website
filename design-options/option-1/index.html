@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Option 1 — Quiet Editorial | CREATE counselling redesign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@400;500&display=swap">
+<style>
+:root{
+  --paper:#F7F3EE; --paper-2:#EFE8DF; --ink:#1C1A17; --ink-2:#4A453E; --muted:#6E665C;
+  --clay:#A65A3F; --rule:#D9D0C4;
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"Inter",system-ui,sans-serif;
+  --g:clamp(20px,4vw,64px); --max:1320px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:clamp(19px,1.35vw,21px);line-height:1.55}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+p{margin:0 0 1em}
+h1,h2,h3{font-weight:300;line-height:1.05;margin:0;letter-spacing:-.01em}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--g)}
+.label{font-family:var(--sans);font-size:11.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.label--clay{color:var(--clay)}
+.rule{border:0;border-top:1px solid var(--rule);margin:0}
+.link{font-family:var(--sans);font-size:13px;font-weight:500;letter-spacing:.06em;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+.link:hover{color:var(--clay)}
+.btn{display:inline-block;font-family:var(--sans);font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;background:var(--ink);color:var(--paper);padding:16px 26px}
+.btn:hover{background:var(--clay)}
+.btn--ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn--ghost:hover{background:var(--ink);color:var(--paper)}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:var(--ink);color:var(--paper);padding:8px 14px;z-index:9}
+
+/* Masthead */
+.top{font-family:var(--sans);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;justify-content:space-between;padding-top:10px;padding-bottom:10px}
+header.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:22px;padding-bottom:22px}
+.logo{font-size:30px;font-weight:400;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+.logo b{font-weight:500;letter-spacing:.04em}
+nav.main ul{list-style:none;margin:0;padding:0;display:flex;gap:26px;font-family:var(--sans);font-size:13px;letter-spacing:.02em}
+nav.main a{text-decoration:none}
+nav.main a:hover{color:var(--clay)}
+.menu-btn{display:none;background:none;border:1px solid var(--ink);font-family:var(--sans);font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:9px 14px;cursor:pointer;color:var(--ink)}
+
+/* Hero */
+.hero{padding:clamp(48px,7vw,110px) 0 clamp(56px,7vw,100px)}
+.hero .wrap{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,5vw,80px);align-items:end}
+.hero h1{font-size:clamp(52px,7.4vw,118px);margin:22px 0 32px}
+.hero h1 em{font-style:italic;color:var(--clay)}
+.hero .lede{font-size:clamp(21px,1.7vw,25px);color:var(--ink-2);max-width:34ch;margin-bottom:34px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.hero figure{margin:0}
+.hero figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero figcaption{display:flex;justify-content:space-between;margin-top:12px}
+
+/* Section heads */
+.sec{padding:clamp(64px,8vw,128px) 0}
+.sec-head{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:baseline;border-top:1px solid var(--ink);padding-top:18px;margin-bottom:clamp(36px,5vw,64px)}
+.sec-head .num{font-family:var(--sans);font-size:12px;letter-spacing:.14em;color:var(--clay)}
+.sec-head h2{font-size:clamp(36px,4vw,60px)}
+
+/* Pathways */
+.paths{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--rule)}
+.path{padding:34px 34px 38px 0;border-right:1px solid var(--rule);display:flex;flex-direction:column}
+.path + .path{padding-left:34px}
+.path:last-child{border-right:0}
+.path h3{font-size:clamp(30px,2.6vw,40px);margin:14px 0 16px}
+.path p{color:var(--ink-2)}
+.path ul{list-style:none;padding:0;margin:0 0 28px;font-family:var(--sans);font-size:13.5px;color:var(--ink-2);line-height:1.9}
+.path .link{margin-top:auto;align-self:flex-start}
+
+/* Services */
+.services{background:var(--paper-2)}
+.svc-grid > *{min-width:0}.svc-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,100px)}
+.svc-intro p{font-size:clamp(22px,1.9vw,28px);line-height:1.4;font-weight:300}
+.svc-list{list-style:none;margin:0;padding:0}
+.svc-list li{display:grid;grid-template-columns:1fr auto;gap:8px 24px;padding:26px 0;border-top:1px solid var(--rule)}
+.svc-list li:last-child{border-bottom:1px solid var(--rule)}
+.svc-list h3{font-size:clamp(28px,2.4vw,36px);font-weight:400}
+.svc-list .meta{font-family:var(--sans);font-size:12.5px;color:var(--muted);text-align:right;white-space:nowrap;padding-top:10px}
+.svc-list p{grid-column:1/-1;margin:0;color:var(--ink-2)}
+.approaches{display:flex;flex-wrap:wrap;margin-top:40px;font-family:var(--sans);font-size:13px;color:var(--ink-2);line-height:2}
+.approaches span{white-space:nowrap}
+.approaches span:not(:last-child)::after{content:"·";margin:0 10px;color:var(--clay)}
+
+/* Quote */
+.quote{padding:clamp(80px,10vw,160px) 0;text-align:center}
+.quote blockquote{margin:0 auto;max-width:22ch;font-size:clamp(38px,4.8vw,74px);font-weight:300;font-style:italic;line-height:1.12}
+.quote cite{display:block;margin-top:34px;font-style:normal}
+
+/* About */
+.about .wrap{display:grid;grid-template-columns:5fr 1fr 6fr;gap:0}
+.about figure{margin:0;grid-column:1}
+.about figure img{aspect-ratio:3/4;object-fit:cover;width:100%;object-position:center 30%}
+.about .text{grid-column:3}
+.about h2{font-size:clamp(40px,4.4vw,66px);margin:16px 0 28px}
+.about .text > p{color:var(--ink-2)}
+.creds{margin:34px 0;border-top:1px solid var(--rule)}
+.creds div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--rule);font-size:18px}
+.creds dt{font-family:var(--sans);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+.creds dd{margin:0}
+.name-note{font-style:italic;color:var(--ink-2);border-left:2px solid var(--clay);padding-left:18px;margin-top:8px}
+
+/* Features: book + club */
+.features .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,3vw,40px)}
+.feature{border:1px solid var(--rule);background:#FBF9F5;display:flex;flex-direction:column}
+.feature .art{aspect-ratio:16/10;border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
+.feature .body{padding:clamp(26px,3vw,44px);display:flex;flex-direction:column;flex:1}
+.feature h3{font-size:clamp(32px,3vw,46px);margin:14px 0 18px}
+.feature p{color:var(--ink-2)}
+.feature .foot{margin-top:auto;padding-top:14px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.art--book{background:#FBF9F5}
+.art--club{background:var(--ink);color:var(--paper)}
+.feature .art--club .bigq{color:var(--paper);margin:0;font-size:clamp(28px,3vw,44px);font-style:italic;font-weight:300;line-height:1.2;text-align:center;max-width:16ch}
+.art--club .bigq span{color:#D79A80}
+.tag{align-self:flex-start;font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase;border:1px solid currentColor;padding:5px 9px;color:var(--clay)}
+.signup{display:flex;width:100%;max-width:420px;border-bottom:1px solid var(--ink)}
+.signup input{flex:1;min-width:0;border:0;background:transparent;font-family:var(--sans);font-size:14px;padding:12px 0;color:var(--ink)}
+.signup input::placeholder{color:var(--muted)}
+.signup button{border:0;background:none;font-family:var(--sans);font-size:12.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;color:var(--ink)}
+.signup button:hover{color:var(--clay)}
+
+/* Writing */
+.writing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,44px)}
+.post a{text-decoration:none}
+.post img{aspect-ratio:4/3;object-fit:cover;width:100%;filter:saturate(.75)}
+.post .label{display:block;margin:18px 0 10px}
+.post h3{font-size:clamp(25px,2vw,30px);font-weight:400;line-height:1.15}
+.post a:hover h3{color:var(--clay)}
+.writing-more{margin-top:44px}
+
+/* CTA */
+.cta{background:var(--ink);color:var(--paper);padding:clamp(80px,10vw,150px) 0}
+.cta .wrap{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,6vw,100px);align-items:end}
+.cta h2{font-size:clamp(46px,6vw,96px)}
+.cta h2 em{color:#D79A80}
+.cta p{color:#CFC6BA}
+.cta .label{color:#A79C8F}
+.cta .btn{background:var(--paper);color:var(--ink)}
+.cta .btn:hover{background:#D79A80}
+.cta .small{font-family:var(--sans);font-size:13px;margin-top:22px;line-height:1.7}
+.cta .small a{color:var(--paper)}
+
+/* Footer */
+footer{padding:56px 0 40px;font-family:var(--sans);font-size:13px;color:var(--ink-2)}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer .logo{font-family:var(--serif);font-size:28px;color:var(--ink)}
+footer h4{font-family:var(--sans);font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+footer ul{list-style:none;margin:0;padding:0;line-height:2}
+footer a{text-decoration:none}
+footer a:hover{color:var(--clay)}
+footer .base{margin-top:48px;padding-top:20px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:12px}
+
+/* Responsive */
+@media (max-width:1100px){
+  nav.main ul{gap:18px;font-size:12.5px}
+}
+@media (max-width:980px){
+  .menu-btn{display:block}
+  nav.main{display:none;position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:1px solid var(--rule);z-index:5}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:8px var(--g) 20px;font-size:15px}
+  nav.main li a{display:block;padding:12px 0;border-bottom:1px solid var(--rule)}
+  header.mast{position:relative}
+  .hero .wrap,.svc-grid,.cta .wrap{grid-template-columns:1fr}
+  .about .wrap{grid-template-columns:1fr;gap:40px}
+  .about .text{grid-column:1}
+  .paths{grid-template-columns:1fr}
+  .path,.path + .path{padding:30px 0;border-right:0;border-bottom:1px solid var(--rule)}
+  .features .wrap{grid-template-columns:1fr}
+  .writing-grid{grid-template-columns:1fr 1fr}
+  .writing-grid .post:nth-child(3){display:none}
+  footer .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  .top .wrap span:last-child{display:none}
+  .logo{font-size:25px}
+  .sec-head{grid-template-columns:1fr;gap:8px}
+  .writing-grid{grid-template-columns:1fr}
+  .writing-grid .post:nth-child(3){display:block}
+  .svc-list li{grid-template-columns:1fr}
+  .svc-list .meta{text-align:left;padding-top:0}
+  .creds div{grid-template-columns:1fr;gap:2px}
+  footer .cols{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="top"><div class="wrap"><span>Counselling · Art Therapy · Calgary, AB</span><span>Kathryn Kazmerik, MSW, RSW, DTATI</span></div></div>
+
+<header class="mast">
+  <div class="wrap">
+    <a class="logo" href="#"><b>CREATE</b> counselling</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="main" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#counselling">Counselling</a></li>
+        <li><a href="#services">Art Therapy &amp; Workshops</a></li>
+        <li><a href="#writing">Writing</a></li>
+        <li><a href="#book-club">Book Club</a></li>
+        <li><a href="#childrens-book">Children’s Book</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<hr class="rule">
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="label label--clay">Child, Family &amp; Individual Counselling</span>
+        <h1 id="hero-title">Create curiosity. Create connection. <em>Create&nbsp;solutions.</em></h1>
+        <p class="lede">Relational, creative counselling and art therapy for children, parents and adults in Calgary, grounded in attachment and emotional intelligence.</p>
+        <div class="ctas">
+          <a class="btn" href="#contact">Book a consultation</a>
+          <a class="link" href="#counselling">Find the right support</a>
+        </div>
+      </div>
+      <figure>
+        <img src="../../assets/img/kathryn-portrait.jpg" alt="Portrait of Kathryn Kazmerik" width="1000" height="1500">
+        <figcaption><span class="label">Kathryn Kazmerik</span><span class="label">Calgary, AB</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sec" id="counselling" aria-labelledby="paths-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><span class="num">01 — Who I work with</span><h2 id="paths-title">Support for every part of the family system</h2></div>
+      <div class="paths">
+        <article class="path">
+          <span class="label">For parents</span>
+          <h3>Children &amp; families</h3>
+          <p>Helping parents become healing agents in their children’s lives, and giving children a voice within the family.</p>
+          <ul><li>Attachment &amp; parent–child relationships</li><li>Emotion regulation &amp; behaviour</li><li>Family interaction patterns</li><li>Play &amp; art therapy for kids</li></ul>
+          <a class="link" href="#services">Counselling for families</a>
+        </article>
+        <article class="path">
+          <span class="label">For you</span>
+          <h3>Adults</h3>
+          <p>A respectful, collaborative space to explore what becomes possible through your own agency and resilience.</p>
+          <ul><li>Anxiety, stress &amp; trauma</li><li>Boundaries &amp; communication</li><li>Self-worth &amp; personal growth</li><li>Faith &amp; meaning</li></ul>
+          <a class="link" href="#services">Individual counselling</a>
+        </article>
+        <article class="path">
+          <span class="label">For groups</span>
+          <h3>Schools, churches &amp; organizations</h3>
+          <p>Art therapy workshops and psychoeducational presentations for caregivers, educators and community teams.</p>
+          <ul><li>Attachment &amp; emotional intelligence</li><li>Emotion coaching</li><li>Boundaries</li><li>Coping &amp; grounding skills</li></ul>
+          <a class="link" href="#services">Workshops &amp; talks</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec services" id="services" aria-labelledby="svc-title">
+    <div class="wrap">
+      <div class="sec-head"><span class="num">02 — Services</span><h2 id="svc-title">Creative, relational, evidence-informed</h2></div>
+      <div class="svc-grid">
+        <div class="svc-intro">
+          <p>My goal is that every client has a relational, respectful and empowering experience. I draw on art therapy, systemic family therapy and attachment-informed practice to help people recognize their capacities and find new possibilities.</p>
+          <div class="approaches" aria-label="Therapeutic approaches">
+            <span>Art therapy</span><span>Play therapy</span><span>Systemic family therapy</span><span>Solution focused</span><span>Narrative</span><span>Trauma-informed</span><span>Attachment-informed</span><span>Emotion-focused</span><span>Somatic</span><span>Mindfulness</span>
+          </div>
+        </div>
+        <ul class="svc-list">
+          <li><h3>Counselling</h3><span class="meta">$220 · 50 min</span><p>Child, family and individual sessions, offered through Masters Counselling Services.</p></li>
+          <li><h3>Art therapy workshops</h3><span class="meta">$450 · 90 min</span><p>For groups of 5–20. Explore and express emotion through the creative process. No art experience needed; all materials provided.</p></li>
+          <li><h3>Psychoeducation</h3><span class="meta">$400 · 1 hr</span><p>Engaging presentations on attachment, emotional intelligence, emotion coaching and boundaries, for groups of 10–100.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote" aria-label="A note from Kathryn">
+    <div class="wrap">
+      <blockquote>“I love the relational nature of my work and I am intentional about working collaboratively with my clients.”</blockquote>
+      <cite class="label">— Kathryn Kazmerik</cite>
+    </div>
+  </section>
+  <hr class="rule">
+
+  <section class="sec about" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <figure><img src="../../assets/img/kathryn-about.jpg" alt="Kathryn holding her baby daughter among garden leaves" width="1500" height="2250"></figure>
+      <div class="text">
+        <span class="label label--clay">03 — About</span>
+        <h2 id="about-title">Hi, I’m Kathryn.</h2>
+        <p>Born in Northern Ireland and raised in Ontario, I now live in Alberta with my husband, our daughter and our dog, Paul. My career began in social work in Cambodia, and has since spanned trauma work with women and youth, systemic family therapy at the Calgary Family Therapy Centre and child and family counselling at YW Calgary.</p>
+        <p>I see my work with children, families and adults as both interventive and preventative: supporting people in the present while protecting outcomes later in life.</p>
+        <dl class="creds">
+          <div><dt>MSW</dt><dd>Master of Social Work, clinical specialization, University of Calgary</dd></div>
+          <div><dt>RSW</dt><dd>Registered Social Worker, Alberta College of Social Workers</dd></div>
+          <div><dt>DTATI</dt><dd>Post-Graduate Certificate, Toronto Art Therapy Institute</dd></div>
+          <div><dt>CATA</dt><dd>Professional member, Canadian Art Therapy Association</dd></div>
+        </dl>
+        <p class="name-note">CREATE names my approach: to create safety, curiosity and connection, to co-create meaning with my clients, and, from my faith, to create order where there is chaos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec features" aria-label="Projects" style="padding-top:0">
+    <div class="wrap">
+      <article class="feature" id="childrens-book">
+        <div class="art art--book" aria-hidden="true">
+          <svg viewBox="0 0 480 300" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+            <defs>
+              <filter id="wc" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="18"/><feGaussianBlur stdDeviation="2.2"/></filter>
+            </defs>
+            <g filter="url(#wc)" opacity=".55">
+              <ellipse cx="190" cy="150" rx="120" ry="80" fill="#E9C9B6"/>
+              <ellipse cx="300" cy="175" rx="95" ry="62" fill="#C9D3C0"/>
+              <circle cx="335" cy="95" r="34" fill="#F0D9A8"/>
+            </g>
+            <g fill="none" stroke="#2B2723" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M70 232 C 140 226, 220 236, 300 230 S 400 226, 420 232"/>
+              <path d="M150 232 L150 160 M150 160 C 128 150, 126 120, 150 112 C 172 118, 174 150, 150 160"/>
+              <path d="M138 140 C 132 130, 136 122, 146 120"/>
+              <path d="M236 232 C 236 214, 238 200, 244 192 C 250 182, 266 180, 272 190 C 278 200, 278 216, 276 232"/>
+              <circle cx="257" cy="172" r="12"/>
+              <path d="M252 172 l.1 0 M262 172 l.1 0" stroke-width="2.4"/>
+              <path d="M300 232 C 300 220, 304 210, 312 206 C 320 202, 330 206, 332 216 C 334 224, 332 230, 332 232"/>
+              <circle cx="316" cy="194" r="9"/>
+              <path d="M276 204 C 286 206, 294 206, 302 212"/>
+              <path d="M335 95 m-20 -8 l-8 -4 M335 95 m22 -6 l9 -5 M335 95 m2 -24 l0 -10"/>
+            </g>
+          </svg>
+        </div>
+        <div class="body">
+          <span class="tag">In progress</span>
+          <h3>A children’s book</h3>
+          <p>I’m writing and illustrating a picture book in soft pen-and-ink and watercolour, drawn from years of helping children and parents find words for big feelings.</p>
+          <div class="foot">
+            <form class="signup" onsubmit="event.preventDefault()" aria-label="Children's book updates">
+              <label class="skip" for="book-email">Email address</label>
+              <input id="book-email" type="email" placeholder="Email for book updates">
+              <button type="submit">Join the list</button>
+            </form>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature" id="book-club">
+        <div class="art art--club" aria-hidden="true">
+          <p class="bigq">Faith <span>&amp;</span> the inner&nbsp;life</p>
+        </div>
+        <div class="body">
+          <span class="tag">Details to come</span>
+          <h3>A reading circle on faith and mental health</h3>
+          <p>A book club I’m co-hosting with a colleague, for thoughtful readers who want to explore where faith, psychology and wellbeing meet, through careful reading and honest conversation.</p>
+          <div class="foot">
+            <form class="signup" onsubmit="event.preventDefault()" aria-label="Book club updates">
+              <label class="skip" for="club-email">Email address</label>
+              <input id="club-email" type="email" placeholder="Email to hear when it opens">
+              <button type="submit">Notify me</button>
+            </form>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" id="writing" aria-labelledby="writing-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><span class="num">04 — Writing</span><h2 id="writing-title">Notes on attachment, family and growth</h2></div>
+      <div class="writing-grid">
+        <article class="post"><a href="../../articles/understanding-attachment-nurturing-secure-bonds-from-childhood-to-adulthood/">
+          <img src="../../assets/img/article-attachment.jpg" alt="An older couple walking hand in hand along a beach path" width="1000" height="815">
+          <span class="label">Attachment</span><h3>Understanding Attachment: Nurturing Secure Bonds from Childhood to Adulthood</h3></a></article>
+        <article class="post"><a href="../../articles/stronger-together-the-power-of-systemic-family-therapy/">
+          <img src="../../assets/img/article-family-therapy.jpg" alt="Hands holding a chain of paper-cut people" width="1000" height="667">
+          <span class="label">Families</span><h3>Stronger Together: The Power of Systemic Family Therapy</h3></a></article>
+        <article class="post"><a href="../../articles/blog-post-is-art-therapy-for-you/">
+          <img src="../../assets/img/article-art-therapy.jpg" alt="A cup of brightly coloured pencils" width="1000" height="667">
+          <span class="label">Art therapy</span><h3>Is Art Therapy for You?</h3></a></article>
+      </div>
+      <p class="writing-more"><a class="link" href="../../articles/">All writing</a></p>
+    </div>
+  </section>
+
+  <section class="cta" id="contact" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div>
+        <span class="label">05 — Begin</span>
+        <h2 id="cta-title" style="margin-top:18px">Let’s <em>talk.</em></h2>
+      </div>
+      <div>
+        <p>Counselling sessions for children, families and adults are booked through Masters Counselling Services. For workshops, presentations or questions, write to me directly.</p>
+        <a class="btn" href="https://www.masterscounselling.com/kathryn-kazmerik">Book a consultation</a>
+        <p class="small">Or email <a href="mailto:kathrynkazmerik@gmail.com">kathrynkazmerik@gmail.com</a><br>Receipts provided for insurance and income tax purposes.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="logo" href="#"><b style="font-weight:500">CREATE</b> counselling</a>
+        <p style="margin-top:12px;max-width:34ch">Kathryn Kazmerik, MSW, RSW, DTATI<br>Child, Family &amp; Individual Counsellor · Art Therapist<br>Calgary, Alberta</p>
+      </div>
+      <div><h4>Work with me</h4><ul><li><a href="#counselling">Counselling</a></li><li><a href="#services">Art therapy</a></li><li><a href="#services">Psychoeducation</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4>Read</h4><ul><li><a href="#writing">Writing</a></li><li><a href="#book-club">Book club</a></li><li><a href="#childrens-book">Children’s book</a></li></ul></div>
+      <div><h4>Follow</h4><ul><li><a href="https://www.instagram.com/createcounselling/">Instagram</a></li><li><a href="mailto:kathrynkazmerik@gmail.com">Email</a></li></ul></div>
+    </div>
+    <div class="base"><span>© CREATE counselling</span><span>Registered with the Alberta College of Social Workers · RSW #14856</span></div>
+  </div>
+</footer>
+
+<script>
+const b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
+b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+</script>
+</body>
+</html>
