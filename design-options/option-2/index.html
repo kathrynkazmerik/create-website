@@ -104,7 +104,7 @@
 
     /* Hero */
     .hero { position: relative; padding: clamp(30px, 5vw, 70px) 0 clamp(70px, 9vw, 130px); overflow: hidden; }
-    .hero .wrap { display: grid; grid-template-columns: 1.08fr .92fr; gap: clamp(36px, 6vw, 96px); align-items: center; position: relative; z-index: 1; }
+    .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: clamp(36px, 6vw, 96px); align-items: center; position: relative; z-index: 1; }
     .hero h1 em { color: var(--sage-deep); font-weight: 300; }
     .hero .lede { max-width: 33em; }
     .hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 30px; }
@@ -229,7 +229,8 @@
       .nav.open ul a { display: block; padding: 12px 0; font-size: 18px; font-family: var(--serif); color: var(--ink); border-bottom: 1px solid var(--rule); }
     }
     @media (max-width: 900px) {
-      .hero .wrap, .approach, .about, .book .wrap, .club .wrap { grid-template-columns: 1fr; }
+      .hero .wrap { grid-template-columns: minmax(0, 1fr); }
+      .approach, .about, .book .wrap, .club .wrap { grid-template-columns: 1fr; }
       .hero__frame { margin: 0 auto; max-width: 360px; }
       .hero__sprig { left: 0; }
       .section-head { grid-template-columns: 1fr; gap: 14px; }
@@ -250,7 +251,7 @@
     }
       .club__sub { font-family: var(--serif); font-weight: 330; font-size: clamp(20px, 2vw, 26px); margin: -6px 0 18px; opacity: .85; }
       .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-    .rotator { font-size: clamp(32px, 5.2vw, 70px); white-space: nowrap; line-height: 1.1; margin-bottom: .45em; }
+    .rotator { font-size: clamp(32px, 5.2vw, 70px); white-space: nowrap; line-height: 1.1; height: 1.1em; margin-bottom: .45em; overflow: visible; contain: layout; }
     .rotator__fixed { letter-spacing: .04em; font-weight: 400; }
     .rotator__word { display: inline-block; font-style: italic; font-weight: 300; color: var(--sage-deep);
       transition: opacity .45s ease, filter .45s ease, transform .45s ease; }
@@ -466,8 +467,34 @@
       </div>
     </section>
 
+    <!-- Book club -->
+    <section class="section club" id="club">
+      <div class="wrap">
+        <div>
+          <svg class="club__book" viewBox="0 0 130 70" aria-hidden="true"><g class="pen" filter="url(#wobble)"><path d="M65 14 C50 7 28 6 8 11 L8 62 C28 57 50 58 65 65 C80 58 102 57 122 62 L122 11 C102 6 80 7 65 14Z"/><path d="M65 14 L65 65"/><path d="M18 22 C30 19 42 19 54 22 M18 31 C30 28 42 28 54 31 M18 40 C30 37 42 37 54 40"/><path d="M76 22 C88 19 100 19 112 22 M76 31 C88 28 100 28 112 31"/></g></svg>
+          <p class="eyebrow">Book club &amp; Substack · forming now</p>
+          <h2>Rooted and Becoming</h2>
+          <p class="club__sub"><em>A book club and Substack on faith and mental health.</em></p>
+          <p class="lede">Together with a colleague, I’m starting a book club for thoughtful readers who want to explore where belief, psychology and wellbeing meet — reading closely, asking honest questions and talking generously across perspectives.</p>
+        </div>
+        <aside class="club__card" aria-label="Rooted and Becoming details">
+          <h3>At a glance</h3>
+          <dl>
+            <dt>For</dt><dd>Curious, reflective readers — clinicians, people of faith and seekers alike</dd>
+            <dt>Read</dt><dd>Reflections, reading notes and book picks on Substack</dd>
+            <dt>Format</dt><dd>Details to come</dd>
+            <dt>First meeting</dt><dd>Details to come</dd>
+          </dl>
+          <div class="club__actions">
+            <a class="btn" href="../../substack/">Subscribe on Substack</a>
+            <a class="btn btn--ghost" href="mailto:kathrynkazmerik@gmail.com?subject=Rooted%20and%20Becoming%20book%20club">Register your interest</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
     <!-- Children's book -->
-    <section class="section section--oat book" id="book">
+    <section class="section book" id="book">
       <div class="wrap">
         <div class="book__plate" role="img" aria-label="Placeholder illustration: a pen-and-ink sketch of a small house on a hill and a paper boat on watercolour water">
           <span class="book__tag">Illustration placeholder</span>
@@ -508,38 +535,12 @@
         </div>
         <div>
           <p class="eyebrow">Children’s book · in progress</p>
-          <h2>A picture book, <em>drawn slowly.</em></h2>
+          <h2><em>Created with love.</em></h2>
           <p class="status"><i aria-hidden="true"></i> Currently writing &amp; illustrating</p>
           <p class="lede">I’m working on a children’s book in soft pen-and-ink and watercolour — bringing what I’ve learned about feelings, attachment and connection to the page, for children and the grown-ups who read with them.</p>
           <p>Leave your email and I’ll let you know when there’s news to share, from first sketches to publication.</p>
           <a class="btn btn--ghost" href="mailto:kathrynkazmerik@gmail.com?subject=Children%E2%80%99s%20book%20updates">Join the list for updates</a>
         </div>
-      </div>
-    </section>
-
-    <!-- Book club -->
-    <section class="section club" id="club">
-      <div class="wrap">
-        <div>
-          <svg class="club__book" viewBox="0 0 130 70" aria-hidden="true"><g class="pen" filter="url(#wobble)"><path d="M65 14 C50 7 28 6 8 11 L8 62 C28 57 50 58 65 65 C80 58 102 57 122 62 L122 11 C102 6 80 7 65 14Z"/><path d="M65 14 L65 65"/><path d="M18 22 C30 19 42 19 54 22 M18 31 C30 28 42 28 54 31 M18 40 C30 37 42 37 54 40"/><path d="M76 22 C88 19 100 19 112 22 M76 31 C88 28 100 28 112 31"/></g></svg>
-          <p class="eyebrow">Book club &amp; Substack · forming now</p>
-          <h2>Rooted and Becoming</h2>
-          <p class="club__sub"><em>A book club and Substack on faith and mental health.</em></p>
-          <p class="lede">Together with a colleague, I’m starting a book club for thoughtful readers who want to explore where belief, psychology and wellbeing meet — reading closely, asking honest questions and talking generously across perspectives.</p>
-        </div>
-        <aside class="club__card" aria-label="Rooted and Becoming details">
-          <h3>At a glance</h3>
-          <dl>
-            <dt>For</dt><dd>Curious, reflective readers — clinicians, people of faith and seekers alike</dd>
-            <dt>Read</dt><dd>Reflections, reading notes and book picks on Substack</dd>
-            <dt>Format</dt><dd>Details to come</dd>
-            <dt>First meeting</dt><dd>Details to come</dd>
-          </dl>
-          <div class="club__actions">
-            <a class="btn" href="../../substack/">Subscribe on Substack</a>
-            <a class="btn btn--ghost" href="mailto:kathrynkazmerik@gmail.com?subject=Rooted%20and%20Becoming%20book%20club">Register your interest</a>
-          </div>
-        </aside>
       </div>
     </section>
 
