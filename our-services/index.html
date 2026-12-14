@@ -3,229 +3,213 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Services — CREATE counselling</title>
-  <meta name="description" content="Counselling, art therapy workshops and psychoeducational presentations for children, families, caregivers and professionals in Calgary.">
+  <title>Counselling &amp; Art Therapy | CREATE counselling</title>
+  <meta name="description" content="Child and family counselling, individual adult counselling and art therapy in Calgary with Kathryn Kazmerik, MSW, RSW, DTATI.">
   <link rel="canonical" href="https://www.createcounselling.com/our-services/">
-  <meta property="og:title" content="Services">
-  <meta property="og:description" content="Counselling, art therapy workshops and psychoeducational presentations for children, families, caregivers and professionals in Calgary.">
+  <meta property="og:title" content="Counselling &amp; Art Therapy">
+  <meta property="og:description" content="Child and family counselling, individual adult counselling and art therapy in Calgary with Kathryn Kazmerik, MSW, RSW, DTATI.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.createcounselling.com/our-services/">
-  <meta property="og:image" content="https://www.createcounselling.com/assets/img/services-hero.jpg">
+  <meta property="og:image" content="https://www.createcounselling.com/assets/img/kathryn-portrait.jpg">
   <link rel="icon" type="image/png" href="../favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,600;1,6..72,300;1,6..72,400&display=swap">
-  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,100;1,9..144,300..600,100&family=Karla:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../assets/css/studio.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header site-header--overlay">
-    <a class="site-title" href="../">CREATE counselling</a>
-    <nav class="site-nav" aria-label="Main">
-      <ul>
-        <li><a href="../about-2/">About</a></li>
-        <li><a href="../our-services/" aria-current="page">Services</a></li>
-        <li><a href="../articles/">Articles</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <a class="icon-link" href="https://www.instagram.com/createcounselling/" aria-label="CREATE counselling on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>
-      <a class="btn btn--small" href="../contact/">Contact</a>
+  <!-- Shared SVG filters: watercolour bloom + hand-drawn wobble -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="watercolour" x="-30%" y="-30%" width="160%" height="160%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="7" result="noise"/>
+        <feGaussianBlur in="SourceGraphic" stdDeviation="22" result="blur"/>
+        <feDisplacementMap in="blur" in2="noise" scale="90" xChannelSelector="R" yChannelSelector="G" result="disp"/>
+        <feTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="2" seed="3" result="grain"/>
+        <feColorMatrix in="grain" type="saturate" values="0" result="grainG"/>
+        <feComposite in="disp" in2="grainG" operator="arithmetic" k1="0" k2="1" k3="-0.06" k4="0"/>
+      </filter>
+      <filter id="wobble">
+        <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="2" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="CREATE counselling, home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><g class="pen" filter="url(#wobble)"><path d="M20 37 C20 28 19 18 21 5"/><path d="M20.5 24 C14 22 10 17 9.5 11 C15 12.5 19 17 20.5 24Z"/><path d="M20.8 17 C25 14 29 9.5 30 4 C25 5.5 21.5 10 20.8 17Z"/></g></svg>
+        <div><span>CREATE counselling</span><small>Kathryn Kazmerik · Calgary</small></div>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul>
+          <li><a href="../our-services/" aria-current="page">Counselling</a></li>
+          <li><a href="../our-services/#art-therapy">Art Therapy</a></li>
+          <li><a href="../groups/">Groups</a></li>
+          <li><a href="../rooted-and-becoming/">Rooted &amp; Becoming</a></li>
+          <li><a href="../author/">Author</a></li>
+          <li><a href="../about-2/">About</a></li>
+        </ul>
+        <a class="btn" href="../contact/">Book a consultation</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+          <svg viewBox="0 0 26 26" aria-hidden="true"><g class="pen" stroke-width="1.6"><path d="M3 8 C10 7.4 17 8.4 23 7.8"/><path d="M3 13.2 C9 12.8 16 13.6 23 13"/><path d="M3 18.4 C11 18 16 18.8 23 18.2"/></g></svg>
+        </button>
+      </nav>
     </div>
-    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
   </header>
-
-  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
-    <a href="../about-2/">About</a>
-    <a href="../our-services/">Services</a>
-    <a href="../articles/">Articles</a>
-    <a class="icon-link" href="https://www.instagram.com/createcounselling/" aria-label="CREATE counselling on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>
-    <a class="btn" href="../contact/">Contact</a>
-  </nav>
 
   <main id="main">
 
-    <section class="image-hero">
-      <img src="../assets/img/services-hero.jpg" alt="" width="2500" height="1875">
-      <h1>Services</h1>
+    <section class="page-hero">
+      <svg class="wash"  viewBox="0 0 800 800" preserveAspectRatio="none" aria-hidden="true"><g filter="url(#watercolour)" opacity=".55"><ellipse cx="470" cy="360" rx="250" ry="230" fill="#c9d1bd"/><ellipse cx="320" cy="520" rx="170" ry="150" fill="#e6d3bd"/><ellipse cx="560" cy="560" rx="120" ry="110" fill="#d9dccb"/></g></svg>
+      <div class="wrap">
+        <p class="eyebrow">Counselling · Art therapy</p>
+        <h1>Support for children, families <em>and adults.</em></h1>
+        <p class="lede">Relational, evidence-based and creative interventions. Specializing in trauma, attachment and healthy family relationships.</p>
+      </div>
     </section>
 
-    <section class="section">
-      <div class="service">
-        <div class="service__main">
-          <h3>Counselling</h3>
-          <div class="accordion">
-            <details>
-              <summary>Therapeutic Approaches</summary>
-              <div class="accordion__body">
-                <ul>
-                  <li>Art therapy</li>
-                  <li>Play therapy techniques</li>
-                  <li>Systemic family therapy</li>
-                  <li>Solution focused therapy</li>
-                  <li>Narrative therapy</li>
-                  <li>Trauma-informed</li>
-                  <li>Strengths-based</li>
-                  <li>Attachment-informed</li>
-                  <li>Emotion-focused</li>
-                  <li>Somatic</li>
-                  <li>Mindfulness</li>
-                </ul>
-              </div>
-            </details>
-            <details>
-              <summary>Specialty Areas</summary>
-              <div class="accordion__body">
-                <ul>
-                  <li>Trauma</li>
-                  <li>Anxiety</li>
-                  <li>Stress</li>
-                  <li>Parent-child relationships</li>
-                  <li>Family interaction patterns</li>
-                  <li>Attachment</li>
-                  <li>Communication</li>
-                  <li>Boundaries</li>
-                  <li>Emotion regulation</li>
-                  <li>Behavioural issues</li>
-                  <li>Self-esteem/self-worth</li>
-                  <li>Personal growth</li>
-                </ul>
-              </div>
-            </details>
-            <details>
-              <summary>Additional information</summary>
-              <div class="accordion__body">
-                <p>Child, family and individual counselling sessions are currently being provided through Masters Counselling Services. Go to <a href="https://www.masterscounselling.com/kathryn-kazmerik">masterscounselling.com/kathryn-kazmerik</a> to find out more or book a session with Kathryn today.</p>
-                <p>Cost: $220/50 minute session</p>
-              </div>
-            </details>
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+
+        <article class="service" id="families">
+          <div>
+            <svg viewBox="0 0 74 64" aria-hidden="true"><g class="pen" filter="url(#wobble)"><path d="M8 60 L66 60"/><path d="M14 60 L14 30 L36 12 L58 30 L58 60"/><path d="M10 33 L36 10 L62 33"/><path d="M30 60 L30 44 C30 41 42 41 42 44 L42 60"/><path d="M45 32 L53 32 L53 40 L45 40Z"/><path d="M48 18 L48 10 L53 10 L53 22"/></g></svg>
+            <p class="eyebrow">01</p>
+            <h2>Child &amp; family counselling</h2>
+            <p class="meta">50-minute sessions · $220</p>
           </div>
-        </div>
-        <div class="service__desc">
-          <p>As a counsellor, my goal is that my clients have a relational, respectful, and empowering experience through our work together. I seek to help people recognize and utilize their capacities and explore what becomes possible through their agency, resilience and transformation. I particularly love working with children in families because I believe that families are the most important support system and protective mechanism in a child’s life. I want to support parents to become healing agents in their children’s lives and I work to support the voice of the child within family systems. I see my work as both interventive and preventative, supporting families early in life where possible to develop healthy interaction patterns, self-regulation and executive functioning that will benefit family relationships in the present and protect children later in life.</p>
+          <div class="prose">
+            <p class="lede">I believe families are the most important support system and protective mechanism in a child’s life.</p>
+            <p>I support parents to become healing agents in their children’s lives, and I work to support the voice of the child within the family. My work is both interventive and preventative: helping families develop healthy interaction patterns, self-regulation and connection that benefit relationships now and protect children later in life.</p>
+            <ul class="ticks">
+              <li>Parent–child relationships</li><li>Attachment</li><li>Family interaction patterns</li><li>Emotion regulation</li>
+              <li>Behaviour</li><li>Trauma</li><li>Anxiety &amp; stress</li><li>Communication</li>
+            </ul>
+            <a class="btn" href="https://www.masterscounselling.com/kathryn-kazmerik">Book a session</a>
+          </div>
+        </article>
+
+        <article class="service" id="adults">
+          <div>
+            <svg viewBox="0 0 74 64" aria-hidden="true"><g class="pen" filter="url(#wobble)"><path d="M14 30 C14 46 22 54 34 54 C46 54 54 46 54 30 Z"/><path d="M54 34 C64 33 66 44 54 46"/><path d="M8 58 C24 60 46 60 64 57"/><path d="M28 22 C25 17 31 14 28 8"/><path d="M38 22 C35 17 41 14 38 8"/></g></svg>
+            <p class="eyebrow">02</p>
+            <h2>Individual adult counselling</h2>
+            <p class="meta">50-minute sessions · $220</p>
+          </div>
+          <div class="prose">
+            <p class="lede">A relational, respectful and empowering space to explore what you’re carrying.</p>
+            <p>Together we work to recognize and use your capacities, and to explore what becomes possible through your own agency, resilience and growth.</p>
+            <ul class="ticks">
+              <li>Trauma</li><li>Anxiety &amp; stress</li><li>Boundaries</li><li>Communication</li>
+              <li>Self-esteem &amp; self-worth</li><li>Relationships</li><li>Faith &amp; meaning</li><li>Personal growth</li>
+            </ul>
+            <a class="btn" href="https://www.masterscounselling.com/kathryn-kazmerik">Book a session</a>
+          </div>
+        </article>
+
+        <article class="service" id="art-therapy">
+          <div>
+            <svg viewBox="0 0 74 64" aria-hidden="true"><g class="pen" filter="url(#wobble)"><path d="M12 56 L44 24"/><path d="M44 24 C48 18 56 14 62 10 C58 16 54 24 48 28 Z"/><path d="M12 56 C10 58 8 60 6 60 C6 58 8 56 10 54"/><path d="M40 52 C46 46 56 46 62 52 C56 58 46 58 40 52Z"/><path d="M18 20 C22 14 30 14 32 20 C34 26 26 30 20 28"/></g></svg>
+            <p class="eyebrow">03</p>
+            <h2>Art therapy</h2>
+            <p class="meta">For children, teens &amp; adults · within counselling sessions</p>
+          </div>
+          <div class="prose">
+            <p class="lede">Art can say what is hard to put into words.</p>
+            <p>Art therapy uses art materials and the creative process to explore and express feelings and experiences. As a professional art therapist, I use a strengths-based, emotion-focused approach, with mindfulness and body-based practices to grow awareness and regulation. No art experience is needed, and all materials are provided.</p>
+            <ul class="ticks">
+              <li>Trauma &amp; big feelings</li><li>Emotion awareness</li><li>Emotion regulation</li><li>Grounding &amp; coping</li>
+              <li>Self-esteem &amp; identity</li><li>Faith exploration</li>
+            </ul>
+            <a class="btn" href="https://www.masterscounselling.com/kathryn-kazmerik">Book a session</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section section--oat">
+      <div class="wrap split">
+        <h2>How I <em>work.</em></h2>
+        <div>
+          <p class="lede" style="margin-bottom:28px">I draw on a range of therapeutic approaches, chosen to fit each child, family and adult.</p>
+          <div class="chips" aria-label="Therapeutic approaches">
+            <span>Art therapy</span><span>Play therapy techniques</span><span>Systemic family therapy</span><span>Attachment-informed</span><span>Trauma-informed</span><span>Emotion-focused</span><span>Narrative therapy</span><span>Solution-focused</span><span>Strengths-based</span><span>Somatic</span><span>Mindfulness</span>
+          </div>
+          <dl class="facts" style="margin-top:40px">
+            <dt>Booking</dt><dd>Sessions are booked through <a href="https://www.masterscounselling.com/kathryn-kazmerik">Masters Counselling Services</a>.</dd>
+            <dt>Fees</dt><dd>$220 per 50-minute session.</dd>
+            <dt>Insurance</dt><dd>Receipts are provided for insurance and income-tax purposes. I’m a Registered Social Worker (RSW #14856), so please check your plan’s coverage for counselling with an RSW.</dd>
+          </dl>
+          <p style="margin-top:32px"><a class="link" href="../groups/">Looking for groups or a presentation? →</a></p>
         </div>
       </div>
     </section>
-    <section class="section section--peach">
-      <div class="service">
-        <div class="service__main">
-          <h3>Art Therapy</h3>
-          <div class="accordion">
-            <details>
-              <summary>Who is it for?</summary>
-              <div class="accordion__body">
-                <ul>
-                  <li>Children</li>
-                  <li>Youth</li>
-                  <li>Student groups</li>
-                  <li>Parents</li>
-                  <li>Families</li>
-                  <li>Teachers</li>
-                  <li>Early childhood educators</li>
-                  <li>Counsellors</li>
-                  <li>Social workers</li>
-                  <li>Child and youth workers</li>
-                  <li>Non-profit organizations</li>
-                  <li>Community-based supports</li>
-                  <li>Church groups</li>
-                </ul>
-              </div>
-            </details>
-            <details>
-              <summary>Art therapy topics</summary>
-              <div class="accordion__body">
-                <ul>
-                  <li>Emotion awareness</li>
-                  <li>Understand our emotions</li>
-                  <li>Emotion regulation</li>
-                  <li>Self-esteem/self-worth</li>
-                  <li>Self-care</li>
-                  <li>Self-reflection</li>
-                  <li>Individual identity</li>
-                  <li>Group identity</li>
-                  <li>Grounding skills</li>
-                  <li>Coping skills</li>
-                  <li>Boundaries</li>
-                  <li>Anxiety</li>
-                  <li>Stress</li>
-                  <li>Faith exploration</li>
-                </ul>
-              </div>
-            </details>
-            <details>
-              <summary>Additional information</summary>
-              <div class="accordion__body">
-                <p>Are you interested in an art therapy workshop, but don’t see a relevant theme listed above? <a href="../contact/">Contact me</a> to find out if I can accommodate your need and group.</p>
-                <p>Art therapy workshops are typically 90 minutes (depending on your group size).</p>
-                <p>Ideal group size: 5 - 20 participants</p>
-                <p>Cost: $450/90 min workshop</p>
-              </div>
-            </details>
-          </div>
+
+    <section class="section section--oat cta" id="contact">
+      <svg class="wash" viewBox="0 0 1100 560" preserveAspectRatio="none" aria-hidden="true"><g filter="url(#watercolour)" opacity=".5"><ellipse cx="420" cy="290" rx="300" ry="170" fill="#f2e7d6"/><ellipse cx="700" cy="270" rx="260" ry="160" fill="#d3dac8"/></g></svg>
+      <div class="inner">
+        <p class="eyebrow" style="justify-content:center">Let’s talk</p>
+        <h2>Take the first step, <em>gently.</em></h2>
+        <p class="lede">Counselling sessions are booked through Masters Counselling Services. For groups, presentations or anything else, email me directly.</p>
+        <div class="actions">
+          <a class="btn" href="https://www.masterscounselling.com/kathryn-kazmerik">Book a session</a>
+          <a class="btn btn--ghost" href="mailto:kathrynkazmerik@gmail.com">Email Kathryn</a>
         </div>
-        <div class="service__desc">
-          <p>I offer a range of art therapy workshops designed to help participants explore and express their emotions and experiences through the creative process. Art therapy is a powerful tool for self-discovery, healing and personal growth. As a professional art therapist, I use a strengths-based, emotion-focused approach, incorporating mindfulness and body-based exercises to grow participants awareness and regulation skills. Each workshop is designed to provide participants with a safe and supportive environment to engage with the art materials and the therapeutic process. No prior art experience is necessary and all materials are provided. All art therapy workshops can be adapted to meet the specific needs of your group.</p>
-        </div>
+        <p class="note">Receipts provided for insurance and income-tax purposes · RSW #14856</p>
       </div>
     </section>
-    <section class="section">
-      <div class="service">
-        <div class="service__main">
-          <h3>Psychoeducation</h3>
-          <div class="accordion">
-            <details>
-              <summary>Who is it for?</summary>
-              <div class="accordion__body">
-                <ul>
-                  <li>Parents</li>
-                  <li>Foster/adoptive parents</li>
-                  <li>Extended family members</li>
-                  <li>Teachers</li>
-                  <li>Early childhood educators</li>
-                  <li>Counsellors</li>
-                  <li>Social workers</li>
-                  <li>Child and youth workers</li>
-                  <li>Non-profit organizations</li>
-                  <li>Community-based supports</li>
-                  <li>Church groups</li>
-                </ul>
-              </div>
-            </details>
-            <details>
-              <summary>Presentation Topics</summary>
-              <div class="accordion__body">
-                <ul>
-                  <li>Attachment</li>
-                  <li>Emotional Intelligence</li>
-                  <li>Emotion Coaching</li>
-                  <li>Boundaries</li>
-                </ul>
-              </div>
-            </details>
-            <details>
-              <summary>Additional Information</summary>
-              <div class="accordion__body">
-                <p>Are you interested in a psychoeducation presentation, but don’t see a relevant theme listed above? <a href="../contact/">Contact me</a> to find out if I can accommodate your need and group.</p>
-                <p>Psychoeducation presentations are typically 1 hour (but can be adapted to fit your need).</p>
-                <p>Ideal group size: 10 - 100 participants</p>
-                <p>Cost: $400/1 hour presentation</p>
-              </div>
-            </details>
-          </div>
-        </div>
-        <div class="service__desc">
-          <p>I am dedicated to providing engaging and informative presentations on various psychosocial topics related to attachment, emotion regulation and healthy relationships. As a counsellor and mental health professional, I understand that caregivers are essential when supporting child and family mental health. Psycho-educational presentations will focus on developing the awareness and insight of caregivers to create strong psychological and emotional foundations for children and greater outcomes later in life. Presentations are available for a variety of audiences, providing information on various issues and the tools necessary to address them.</p>
-        </div>
-      </div>
-    </section>
+
   </main>
 
-  <footer class="site-footer">
-    <h2>Let’s Talk!</h2>
-    <a class="btn btn--large" href="../contact/">Schedule a Consultation</a>
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <a class="brand" href="../">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><g class="pen" filter="url(#wobble)"><path d="M20 37 C20 28 19 18 21 5"/><path d="M20.5 24 C14 22 10 17 9.5 11 C15 12.5 19 17 20.5 24Z"/><path d="M20.8 17 C25 14 29 9.5 30 4 C25 5.5 21.5 10 20.8 17Z"/></g></svg>
+            <div><span>CREATE counselling</span></div>
+          </a>
+          <p>Kathryn Kazmerik, MSW, RSW, DTATI<br>Child &amp; Family Counsellor · Registered Social Worker · Art Therapist<br>Calgary, Alberta</p>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <ul>
+            <li><a href="../our-services/#families">Children &amp; families</a></li>
+            <li><a href="../our-services/#adults">Adults</a></li>
+            <li><a href="../our-services/#art-therapy">Art therapy</a></li>
+            <li><a href="../groups/">Groups &amp; presentations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Read</h4>
+          <ul>
+            <li><a href="../rooted-and-becoming/">Rooted and Becoming</a></li>
+            <li><a href="../author/">Author</a></li>
+            <li><a href="../about-2/">About Kathryn</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:kathrynkazmerik@gmail.com">kathrynkazmerik@gmail.com</a></li>
+            <li><a href="https://www.instagram.com/createcounselling/">Instagram</a></li>
+            <li><a href="https://www.masterscounselling.com/kathryn-kazmerik">Book a session</a></li>
+            <li><a href="../contact/">Contact &amp; fees</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="fine">
+        <span>© CREATE counselling</span>
+        <span>Registered with the Alberta College of Social Workers · Member, Canadian Art Therapy Association</span>
+      </div>
+    </div>
   </footer>
 
-  <script src="../assets/js/site.js"></script>
+  <script src="../assets/js/studio.js"></script>
 </body>
 </html>
