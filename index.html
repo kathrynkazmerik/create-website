@@ -269,6 +269,9 @@
     .author__pen { width: 52px; height: 62px; display: block; margin: 0 auto 18px; }
     .author .eyebrow { justify-content: center; }
     .author h2 em { color: var(--sage-deep); font-weight: 300; }
+      /* Size the rotating headline to its column so the longest word always fits */
+    .hero__text { container-type: inline-size; min-width: 0; }
+    @supports (font-size: 1cqi) { .rotator { font-size: min(70px, 9.6cqi); } }
   </style>
 </head>
 <body>
@@ -327,7 +330,7 @@
         </g>
       </svg>
       <div class="wrap">
-        <div>
+        <div class="hero__text">
           <p class="eyebrow">Counselling · Art Therapy · Calgary</p>
           <h1 class="rotator"><span class="rotator__fixed">CREATE</span> <span class="rotator__word" aria-hidden="true">counselling</span><span class="sr-only">counselling</span></h1>
           <p class="lede">Relational, evidence-based and creative interventions for children, families and adults in Calgary. Specializing in trauma, attachment and healthy family relationships.</p>
