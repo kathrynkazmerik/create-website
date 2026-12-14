@@ -163,12 +163,6 @@
     .creds strong { display: block; color: var(--ink); font-weight: 600; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
 
     /* Book */
-    .book { overflow: hidden; }
-    .book .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 7vw, 110px); align-items: center; position: relative; z-index: 1; }
-    .book__plate { position: relative; aspect-ratio: 5/4; background: #fbf8f2; border: 1px solid var(--rule); box-shadow: 0 30px 60px -40px rgba(60,50,30,.45); overflow: hidden; }
-    .book__plate svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-    .book__tag { position: absolute; z-index: 2; top: 16px; left: 16px; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); background: rgba(251,248,242,.85); padding: 4px 10px; border: 1px solid var(--rule); }
-    .book h2 em { font-weight: 300; color: var(--sage-deep); }
     .status { display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; color: var(--ink-soft); margin-bottom: 26px; }
     .status i { width: 8px; height: 8px; border-radius: 50%; background: var(--clay); display: inline-block; }
 
@@ -230,7 +224,7 @@
     }
     @media (max-width: 900px) {
       .hero .wrap { grid-template-columns: minmax(0, 1fr); }
-      .approach, .about, .book .wrap, .club .wrap { grid-template-columns: 1fr; }
+      .approach, .about, .club .wrap { grid-template-columns: 1fr; }
       .hero__frame { margin: 0 auto; max-width: 360px; }
       .hero__sprig { left: 0; }
       .section-head { grid-template-columns: 1fr; gap: 14px; }
@@ -265,6 +259,11 @@
     .groups .path .link--ext { margin-top: auto; }
     #groups h2 em { color: var(--sage-deep); font-weight: 300; }
       .badge { display: inline-block; align-self: flex-start; font-size: 12px !important; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; color: var(--sage-deep) !important; border: 1px solid var(--sage); border-radius: 999px; padding: 4px 12px; margin: 0 0 14px; line-height: 1.4; }
+      .author { text-align: center; }
+    .author__inner { max-width: 640px; margin: 0 auto; padding: 0 24px; }
+    .author__pen { width: 52px; height: 62px; display: block; margin: 0 auto 18px; }
+    .author .eyebrow { justify-content: center; }
+    .author h2 em { color: var(--sage-deep); font-weight: 300; }
   </style>
 </head>
 <body>
@@ -300,7 +299,7 @@
           <li><a href="#approach">Art Therapy</a></li>
           <li><a href="#groups">Groups</a></li>
           <li><a href="#club">Rooted &amp; Becoming</a></li>
-          <li><a href="#book">Children’s Book</a></li>
+          <li><a href="#author">Author</a></li>
           <li><a href="#about">About</a></li>
         </ul>
         <a class="btn" href="#contact">Book a consultation</a>
@@ -534,54 +533,13 @@
       </div>
     </section>
 
-    <!-- Children's book -->
-    <section class="section book" id="book">
-      <div class="wrap">
-        <div class="book__plate" role="img" aria-label="Placeholder illustration: a pen-and-ink sketch of a small house on a hill and a paper boat on watercolour water">
-          <span class="book__tag">Illustration placeholder</span>
-          <svg viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <g filter="url(#watercolour)" opacity=".75">
-              <ellipse cx="250" cy="330" rx="300" ry="70" fill="#b9c7c4"/>
-              <ellipse cx="140" cy="220" rx="150" ry="70" fill="#c8d0b6"/>
-              <ellipse cx="380" cy="110" rx="70" ry="60" fill="#efd8b8"/>
-            </g>
-            <g class="pen" filter="url(#wobble)" stroke-width="1.2">
-              <!-- hill -->
-              <path d="M-10 262 C60 220 130 200 210 214 C270 224 320 250 360 262"/>
-              <!-- house -->
-              <path d="M116 214 L116 176 L142 154 L168 176 L168 212"/>
-              <path d="M110 180 L142 151 L174 180"/>
-              <path d="M136 212 L136 192 L148 192 L148 211"/>
-              <path d="M152 169 L160 169 L160 177 L152 177Z"/>
-              <path d="M158 160 L158 148 L164 148 L164 165"/>
-              <path d="M161 144 C158 136 166 132 162 124"/>
-              <!-- tree -->
-              <path d="M200 216 C201 196 200 180 202 164"/>
-              <path d="M202 168 C188 166 182 152 190 142 C186 128 202 120 210 130 C222 126 230 140 222 150 C228 162 214 172 202 168Z"/>
-              <!-- water lines -->
-              <path d="M40 300 C70 296 90 302 120 298"/><path d="M300 318 C330 314 350 320 380 316"/><path d="M180 344 C210 340 240 346 270 342"/><path d="M380 290 C400 288 420 292 440 289"/>
-              <!-- paper boat -->
-              <path d="M292 292 L372 292 L356 308 L306 308 Z"/>
-              <path d="M312 292 L332 250 L352 292"/>
-              <path d="M332 250 L332 292"/>
-              <!-- birds -->
-              <path d="M300 90 C306 84 310 84 314 90 C318 84 322 84 328 90"/>
-              <path d="M340 70 C344 66 347 66 350 70 C353 66 356 66 360 70"/>
-              <!-- sun -->
-              <path d="M380 82 C398 80 410 96 404 112 C398 128 374 130 364 116 C354 102 362 84 380 82Z"/>
-              <!-- grass hatching -->
-              <path d="M60 246 l3 -8 M70 242 l2 -9 M226 222 l3 -8 M236 226 l2 -9 M250 230 l3 -8"/>
-            </g>
-          </svg>
-        </div>
-        <div>
-          <p class="eyebrow">Children’s book · in progress</p>
-          <h2><em>Created with love.</em></h2>
-          <p class="status"><i aria-hidden="true"></i> Currently writing &amp; illustrating</p>
-          <p class="lede">I’m working on a children’s book in soft pen-and-ink and watercolour — bringing what I’ve learned about feelings, attachment and connection to the page, for children and the grown-ups who read with them.</p>
-          <p>Leave your email and I’ll let you know when there’s news to share, from first sketches to publication.</p>
-          <a class="btn btn--ghost" href="mailto:kathrynkazmerik@gmail.com?subject=Children%E2%80%99s%20book%20updates">Join the list for updates</a>
-        </div>
+    <!-- Author: coming soon -->
+    <section class="section author" id="author">
+      <div class="author__inner">
+        <svg class="author__pen" viewBox="0 0 120 140" aria-hidden="true"><g class="pen" filter="url(#wobble)"><path d="M60 136 C58 110 57 80 64 40 C67 26 72 14 80 4"/><path d="M59 108 C44 104 33 92 30 78 C45 80 56 92 59 108Z"/><path d="M45 88 L58 104"/><path d="M61 84 C75 78 85 66 88 52 C74 55 63 67 61 84Z"/><path d="M74 64 L63 80"/><path d="M62 60 C50 54 44 42 44 30 C55 35 62 46 62 60Z"/><path d="M52 40 L61 56"/><path d="M70 34 C80 30 86 22 88 12 C78 14 72 22 70 34Z"/></g></svg>
+        <p class="eyebrow">Author · Coming soon</p>
+        <h2><em>Created with love.</em></h2>
+        <p class="lede">Alongside my clinical work, I write and illustrate. There’s more to share soon.</p>
       </div>
     </section>
 
@@ -626,7 +584,7 @@
         <div>
           <h4>Read</h4>
           <ul>
-            <li><a href="#book">Children’s book</a></li>
+            <li><a href="#author">Author</a></li>
             <li><a href="#club">Rooted and Becoming</a></li>
           </ul>
         </div>
