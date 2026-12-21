@@ -345,3 +345,12 @@ footer { border-top: 1px solid var(--rule); padding: 56px 0 40px; font-size: 14.
   .service ul.ticks { columns: 1; }
   .quals li { grid-template-columns: 1fr; gap: 4px; }
 }
+
+/* Book club: single centred column */
+.club .wrap.club-solo, .page-club .wrap.club-solo { display: block; max-width: 760px; text-align: center; }
+.club-solo .club__book { display: block; margin-inline: auto; }
+.club-solo p { margin-inline: auto; max-width: 34em; }
+.club-solo .btn { margin-top: 12px; }
+.page-club .club-solo .note { margin-top: 16px; font-size: 14px; }
+.club-solo .eyebrow { justify-content: center; }
+.club-solo h1 { max-width: none; text-wrap: balance; }
