@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Held Between the Lines | CREATE counselling</title>
+  <meta name="description" content="Held Between the Lines: an inclusive book club for Christians on faith, mental health and wellbeing, hosted by two therapists.">
+  <link rel="canonical" href="https://www.createcounselling.com/held-between-the-lines/">
+  <meta property="og:title" content="Held Between the Lines">
+  <meta property="og:description" content="Held Between the Lines: an inclusive book club for Christians on faith, mental health and wellbeing, hosted by two therapists.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.createcounselling.com/held-between-the-lines/">
+  <meta property="og:image" content="https://www.createcounselling.com/assets/img/kathryn-portrait.jpg">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,100;1,9..144,300..600,100&family=Karla:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../assets/css/studio.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Shared SVG filters: watercolour bloom + hand-drawn wobble -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="watercolour" x="-30%" y="-30%" width="160%" height="160%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="7" result="noise"/>
+        <feGaussianBlur in="SourceGraphic" stdDeviation="22" result="blur"/>
+        <feDisplacementMap in="blur" in2="noise" scale="90" xChannelSelector="R" yChannelSelector="G" result="disp"/>
+        <feTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="2" seed="3" result="grain"/>
+        <feColorMatrix in="grain" type="saturate" values="0" result="grainG"/>
+        <feComposite in="disp" in2="grainG" operator="arithmetic" k1="0" k2="1" k3="-0.06" k4="0"/>
+      </filter>
+      <filter id="wobble">
+        <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="2" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="CREATE counselling, home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><g class="pen" filter="url(#wobble)"><path d="M20 37 C20 28 19 18 21 5"/><path d="M20.5 24 C14 22 10 17 9.5 11 C15 12.5 19 17 20.5 24Z"/><path d="M20.8 17 C25 14 29 9.5 30 4 C25 5.5 21.5 10 20.8 17Z"/></g></svg>
+        <div><span>CREATE counselling</span><small>Kathryn Kazmerik · Calgary</small></div>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul>
+          <li><a href="../our-services/">Counselling</a></li>
+          <li><a href="../our-services/#art-therapy">Art Therapy</a></li>
+          <li><a href="../groups/">Groups</a></li>
+          <li><a href="../held-between-the-lines/" aria-current="page">Book Club</a></li>
+          <li><a href="../author/">Author</a></li>
+          <li><a href="../about-2/">About</a></li>
+        </ul>
+        <a class="btn" href="../contact/">Book a consultation</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+          <svg viewBox="0 0 26 26" aria-hidden="true"><g class="pen" stroke-width="1.6"><path d="M3 8 C10 7.4 17 8.4 23 7.8"/><path d="M3 13.2 C9 12.8 16 13.6 23 13"/><path d="M3 18.4 C11 18 16 18.8 23 18.2"/></g></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="section page-club">
+      <div class="wrap club-solo">
+        <svg class="club__book" viewBox="0 0 130 70" aria-hidden="true"><g class="pen" filter="url(#wobble)"><path d="M65 14 C50 7 28 6 8 11 L8 62 C28 57 50 58 65 65 C80 58 102 57 122 62 L122 11 C102 6 80 7 65 14Z"/><path d="M65 14 L65 65"/><path d="M18 22 C30 19 42 19 54 22 M18 31 C30 28 42 28 54 31 M18 40 C30 37 42 37 54 40"/><path d="M76 22 C88 19 100 19 112 22 M76 31 C88 28 100 28 112 31"/></g></svg>
+        <p class="eyebrow">Book club · Coming soon</p>
+        <h1 style="font-weight:300">Held Between the Lines</h1>
+        <p class="club__sub"><em>A book club hosted by two therapists who love theology.</em></p>
+        <p class="lede">An inclusive book club for Christians, where faith meets mental health and wellbeing. We read, reflect and wonder together, and questions are always welcome.</p>
+        <p>We bring our counselling lens, not all the answers. The club is reading and conversation, not therapy.</p>
+        <p>It will begin as a read-along on Substack.</p>
+        <a class="btn" href="mailto:kathryn@createcounselling.com?subject=Held%20Between%20the%20Lines%20book%20club">Register your interest</a>
+        <!-- When the Substack exists, add its link here and remove the note below. -->
+        <p class="note">Substack link coming soon.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <a class="brand" href="../">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><g class="pen" filter="url(#wobble)"><path d="M20 37 C20 28 19 18 21 5"/><path d="M20.5 24 C14 22 10 17 9.5 11 C15 12.5 19 17 20.5 24Z"/><path d="M20.8 17 C25 14 29 9.5 30 4 C25 5.5 21.5 10 20.8 17Z"/></g></svg>
+            <div><span>CREATE counselling</span></div>
+          </a>
+          <p>Kathryn Kazmerik, MSW, RSW, DTATI<br>Child &amp; Family Counsellor · Registered Social Worker · Art Therapist<br>Calgary, Alberta</p>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <ul>
+            <li><a href="../our-services/#families">Children &amp; families</a></li>
+            <li><a href="../our-services/#adults">Adults</a></li>
+            <li><a href="../our-services/#art-therapy">Art therapy</a></li>
+            <li><a href="../groups/">Groups &amp; presentations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Read</h4>
+          <ul>
+            <li><a href="../held-between-the-lines/">Book Club</a></li>
+            <li><a href="../author/">Author</a></li>
+            <li><a href="../about-2/">About Kathryn</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:kathryn@createcounselling.com">kathryn@createcounselling.com</a></li>
+            <li><a href="https://www.instagram.com/createcounselling/">Instagram</a></li>
+            <li><a href="https://www.masterscounselling.com/kathryn-kazmerik">Book a session</a></li>
+            <li><a href="../contact/">Contact &amp; fees</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="fine">
+        <span>© CREATE counselling</span>
+        <span>Registered with the Alberta College of Social Workers · Member, Canadian Art Therapy Association</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/studio.js"></script>
+</body>
+</html>
