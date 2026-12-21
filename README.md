@@ -12,7 +12,7 @@ in a folder named after its web address.
 | Home | `index.html` |
 | Counselling & art therapy | `our-services/index.html` |
 | Groups & presentations | `groups/index.html` |
-| Rooted and Becoming (book club & Substack) | `rooted-and-becoming/index.html` |
+| Held Between the Lines (book club) | `held-between-the-lines/index.html` |
 | Author (coming soon) | `author/index.html` |
 | About | `about-2/index.html` |
 | Contact & fees | `contact/index.html` |
@@ -21,6 +21,6 @@ in a folder named after its web address.
 - **Scripts** (mobile menu and the rotating CREATE headline) live in `assets/js/studio.js`.
 - **Images** live in `assets/img/`. `kathryn-art.jpg` is Kathryn's watercolour, edited to sit on the page colour.
 - **The header, menu, watercolour filters and footer are repeated in every page.** If you change one (say, add a menu item), change it in all of them.
-- **Redirects:** `home/`, `substack/` and the old `articles/` pages only send visitors on to the right page.
+- **Redirects:** `home/`, `substack/`, `rooted-and-becoming/` and the old `articles/` pages only send visitors on to the right page.
 
 Links between pages are relative (`../contact/`), so the site works both on the custom domain and on the `github.io` address.
