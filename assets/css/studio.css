@@ -316,6 +316,7 @@ footer { border-top: 1px solid var(--rule); padding: 56px 0 40px; font-size: 14.
 .page-club h1 em, .page-club h2 em { color: #c9cfbf; }
 .page-club .lede, .page-club p { color: #d9d3c6; }
 .page-club .club__sub { color: var(--paper); }
+.club__words { font-family: var(--serif); font-style: italic; letter-spacing: .04em; opacity: .7; margin-top: 22px; }
 .page-club .btn { background: var(--paper); color: var(--ink); border-color: var(--paper); }
 .page-club .btn:hover { background: #c9cfbf; border-color: #c9cfbf; }
 .page-club .facts dt { color: #b9bfae; }
