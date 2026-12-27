@@ -2,7 +2,7 @@
 
 Source for [www.createcounselling.com](https://www.createcounselling.com), hosted on GitHub Pages.
 Anything pushed to `main` is published automatically (usually within a minute or two) at
-https://kathrynkazmerik.github.io/create-website/. The custom domain still points to Squarespace until its DNS is switched.
+https://www.createcounselling.com/ (the domain is registered with Squarespace and its DNS points to GitHub Pages; the `CNAME` file sets the custom domain, so keep it). Email (MX) records stay at Squarespace: never remove them when changing DNS.
 
 It is a plain HTML/CSS site: no build step, no framework. Each page is one `index.html` file
 in a folder named after its web address.
