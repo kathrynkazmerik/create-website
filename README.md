@@ -24,3 +24,13 @@ in a folder named after its web address.
 - **Redirects:** `home/`, `substack/`, `rooted-and-becoming/` and the old `articles/` pages only send visitors on to the right page.
 
 Links between pages are relative (`../contact/`), so the site works both on the custom domain and on the `github.io` address.
+
+## Substack posts on the Book Club page
+
+The "From the Substack" squares on `held-between-the-lines/` update themselves:
+
+- `.github/workflows/substack.yml` runs every 3 hours (and on demand from the Actions tab).
+- It runs `scripts/update_substack.py`, which reads the Substack RSS feed
+  (`https://heldbetweenthelinesyyc.substack.com/feed` by default) and saves the six latest posts to `assets/data/substack.json`.
+- If anything changed, it commits that file to `main`, which republishes the site.
+- `assets/js/posts.js` draws the squares from that file. With no posts, the section stays hidden.

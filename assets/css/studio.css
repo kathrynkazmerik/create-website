@@ -348,3 +348,23 @@ footer { border-top: 1px solid var(--rule); padding: 56px 0 40px; font-size: 14.
   .service ul.ticks { columns: 1; }
   .quals li { grid-template-columns: 1fr; gap: 4px; }
 }
+
+/* ---------- Book Club: "From the Substack" squares ---------- */
+.feed[hidden] { display: none; }
+.feed h2 { margin-bottom: clamp(28px, 4vw, 44px); }
+.feed__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 28px); }
+.feed-card { aspect-ratio: 1 / 1; display: flex; flex-direction: column; overflow: hidden; background: var(--oat); border: 1px solid var(--rule); color: var(--ink); text-decoration: none; transition: transform .25s ease, box-shadow .25s ease; }
+.feed-card:hover, .feed-card:focus-visible { transform: translateY(-3px); box-shadow: 0 14px 30px -18px rgba(43,42,38,.45); }
+.feed-card__img { width: 100%; height: 36%; object-fit: cover; flex: none; display: block; filter: saturate(.85); }
+.feed-card__body { padding: clamp(18px, 2.2vw, 28px); display: flex; flex-direction: column; flex: 1; min-height: 0; }
+.feed-card__date, .feed-card__title, .feed-card__excerpt { flex-shrink: 0; }
+.feed-card__date { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); margin: 0 0 10px; }
+.feed-card__title { font-family: var(--serif); font-weight: 400; font-size: clamp(20px, 1.9vw, 26px); line-height: 1.2; margin: 0 0 10px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.feed-card__excerpt { color: var(--ink-soft); font-size: 15px; line-height: 1.55; margin: 0; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+.feed-card--image .feed-card__body { padding: 18px 22px; }
+.feed-card--image .feed-card__title { font-size: clamp(18px, 1.6vw, 21px); -webkit-line-clamp: 2; }
+.feed-card--image .feed-card__excerpt { -webkit-line-clamp: 2; }
+.feed-card__more { margin-top: auto; padding-top: 12px; font-size: 13px; letter-spacing: .04em; color: var(--sage-deep); }
+.feed__all { margin-top: clamp(28px, 4vw, 40px); }
+@media (max-width: 1100px) { .feed__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .feed__grid { grid-template-columns: 1fr; } .feed-card { aspect-ratio: auto; min-height: 300px; } .feed-card__img { height: 180px; } }
