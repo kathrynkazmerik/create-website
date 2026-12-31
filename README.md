@@ -27,10 +27,10 @@ Links between pages are relative (`../contact/`), so the site works both on the 
 
 ## Substack posts on the Book Club page
 
-The "From the Substack" squares on `held-between-the-lines/` update themselves:
+The "From the Substack" squares on `held-between-the-lines/` are drawn by `assets/js/posts.js`
+from `assets/data/substack.json`. With no posts, the section stays hidden.
 
-- `.github/workflows/substack.yml` runs every 3 hours (and on demand from the Actions tab).
-- It runs `scripts/update_substack.py`, which reads the Substack RSS feed
-  (`https://heldbetweenthelinesyyc.substack.com/feed` by default) and saves the six latest posts to `assets/data/substack.json`.
-- If anything changed, it commits that file to `main`, which republishes the site.
-- `assets/js/posts.js` draws the squares from that file. With no posts, the section stays hidden.
+To update them (Kathryn says "I posted to Substack"), run `python3 scripts/update_substack.py`.
+It reads `https://heldbetweenthelinesyyc.substack.com/feed` and saves the six latest posts to
+that file; then publish as usual. This can't run as a GitHub Action, because Substack refuses
+requests from GitHub's servers.
